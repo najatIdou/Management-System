@@ -14,9 +14,9 @@ import pymysql
 def get_db_connection():
     return pymysql.connect(
     host='localhost',
-    user='root',
-    password='IkhanNbabaK25489',
-    database='managingsystem'
+    user='',
+    password='',
+    database=''
 )
 
 
